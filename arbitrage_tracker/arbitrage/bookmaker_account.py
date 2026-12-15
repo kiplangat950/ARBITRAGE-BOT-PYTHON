@@ -2,7 +2,7 @@ from arbitrage.base_account import BaseAccount
 
 
 class BookmakerAccount(BaseAccount):
-    """Child class representing a sportsbook account (One-to-Many with Bet)."""
+    
 
     def __init__(self, account_id: str, name: str, balance: float = 0.0, max_limit: float = 5000.0):
         super().__init__(account_id, name, balance)

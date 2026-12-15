@@ -4,7 +4,27 @@ ARBITRAGE : Pyton web application Focus on logging in bookmakers plus placed wag
 OOP Concepts:
 
 
+One-to-Many Relationships - In bookmaker_account.py (around line 24), one bookmarker like 
+
+Pinnacle holds multiple bet instances ie account.add_
+
+Many-to-Many Relationships - betting opportunity niche uses many bookmakers accounts
+
+ENCAPSULATION  - self._account _id , self._balance are protected attributes  that is in   
+
+                           base account.py lines 1-9
+
+               -  bookmaker_account.py lines 9 self._max_limit is private
+
+               - bet.py  @stake.setter forces a betting stake to be > 0
 
 
+   INHERITANCE - Right from line 1 in bookmaker_account.py it imports its modules
+                 
+                 lines 4-8 inherits data from base_account.py (account_id,name,balances)
+
+                   
+
+                   
 
 
