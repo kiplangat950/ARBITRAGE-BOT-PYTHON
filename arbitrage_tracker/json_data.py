@@ -87,6 +87,7 @@ def load_data(filepath: Path = DEFAULT_FILE) -> tuple[dict[str, BookmakerAccount
             arb_id=arb_data["arb_id"],
             match=arb_data["match"],
         )
+        
         for leg in arb_data.get("legs", []):
             acc = accounts.get(leg["account_id"])
             bet = bets_by_id.get(leg["bet_id"])
