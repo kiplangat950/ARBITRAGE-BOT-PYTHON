@@ -1,3 +1,41 @@
+
+
+
+
+
+
+
+
+
+
+
+
+                                                  code structure
+arbitrage_tracker/
+├── arbitrage/       
+│   ├── __init__.py                    
+│   ├── arbitrageopportunity.py   
+│   ├── base_account.py            #Parent class containing betting accounts  
+│   ├── bet.py                     
+│   └── bookmaker_account.py        #Adds bookmaker accounts limits 
+├── data/
+│   └── arbitrage_data.json                 
+├── json_data.py                  
+├── main.py                        
+├── test_oop.py                           #Testing of oop principles                 
+├── .gitignore                    
+├── architecture.png               
+└── README.md                      
+
+                           python main.py       
+                           
+
+
+                           python test_oop.py
+
+
+
+
 ARBITRAGE : Pyton web application Focus on logging in bookmakers plus placed wagers on detected arbitrage opportunities in varous bookies.
 
 
