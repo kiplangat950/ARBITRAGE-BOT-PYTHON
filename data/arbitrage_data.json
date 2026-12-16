@@ -17,6 +17,30 @@
             "name": "Sbobet",
             "balance": 650.0,
             "max_limit": 5000.0
+        },
+        {
+            "account_id": "MATCHBOOK",
+            "name": "MATCHBOOK",
+            "balance": 700.0,
+            "max_limit": 5000.0
+        },
+        {
+            "account_id": "7898",
+            "name": "BETFAIR",
+            "balance": 600.0,
+            "max_limit": 5000.0
+        },
+        {
+            "account_id": "7687",
+            "name": "KALSHI",
+            "balance": 550.0,
+            "max_limit": 5000.0
+        },
+        {
+            "account_id": "MEXC",
+            "name": "MEXC",
+            "balance": 350.0,
+            "max_limit": 5000.0
         }
     ],
     "bets": [],

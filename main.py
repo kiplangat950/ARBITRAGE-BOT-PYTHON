@@ -1,6 +1,28 @@
 from arbitrage import BookmakerAccount, Bet, ArbitrageOpportunity
 from json_data import save_data, load_data
 
+
+def print_many_to_many_lists(accounts: dict, arbs: dict):
+    print("\n -> BOOKMAKERS ")
+    if not arbs:
+        print("- None")
+    for arb in arbs.values():
+        bookies = [f"{acc.name} (${bet.stake:.2f} @ {bet.odds})" for acc, bet in arb._legs]
+        print(f"- [{arb._arb_id}] {arb._match}: {', '.join(bookies)}")
+
+    print("\n-> ARBITRAGE OPPORTUNITIES ")
+    if not accounts:
+        print("- None")
+    for acc in accounts.values():
+        matches = [
+            f"{arb._match} [{arb._arb_id}] (${bet.stake:.2f})"
+            for arb in arbs.values()
+            for leg_acc, bet in arb._legs
+            if leg_acc.account_id == acc.account_id
+        ]
+        print(f"- [{acc.account_id}] {acc.name}: {', '.join(matches) if matches else 'None'}")
+
+
 def main():
     accounts, arbs = load_data()
     print(f"Loaded {len(accounts)} account(s) and {len(arbs)} arbitrage opportunity(s).")
@@ -66,6 +88,8 @@ def main():
                     print(arb)
                     total_profit += arb.guaranteed_profit
 
+                print_many_to_many_lists(accounts, arbs)
+
                 print(f"\nTotal Arbitrage Profit: ${total_profit:.2f}")
                 save_data(accounts, arbs)
                 print("All changes saved to JSON. Goodbye")
@@ -76,6 +100,7 @@ def main():
 
         except (ValueError, KeyError) as e:
             print(f"Error: {e}")
+
 
 if __name__ == "__main__":
     main()
