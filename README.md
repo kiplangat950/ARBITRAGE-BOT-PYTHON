@@ -21,7 +21,7 @@ ENCAPSULATION  - self._account _id , self._balance are protected attributes  tha
 
    INHERITANCE - Right from line 1 in bookmaker_account.py it imports its modules
                  
-                 lines 4-8 inherits data from base_account.py (account_id,name,balances)
+                 lines 4-8 inherits data and attributes from base_account.py (account_id,name,balances)
 
                    
 

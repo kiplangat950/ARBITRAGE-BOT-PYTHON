@@ -68,7 +68,7 @@ def main():
 
                 print(f"\nTotal Arbitrage Profit: ${total_profit:.2f}")
                 save_data(accounts, arbs)
-                print("All changes saved to JSON. Goodbye!")
+                print("All changes saved to JSON. Goodbye")
                 break
 
             else:
